@@ -285,7 +285,7 @@ Argo CD will automatically draw for me the most wonderful chain of resource crea
 
 ![](../assets/2023-04-14-01-35-42.png)
 
-You can click the link on the ingress in Argo CD and be brought to the URL, notice the TLS certificate in a thalo green. Just beautiful.
+You can click the link on the ingress in Argo CD and be brought to the URL, notice the TLS certificate in a phthalo green. Just beautiful.
 
 ![](../assets/2023-04-14-01-38-59.png)
 
