@@ -20,7 +20,7 @@ Latest post from me on [Bluesky](https://bsky.app/profile/dsoderlund.consulting)
     link-target="_blank"
     link-image="true"
     load-more="true"
-    custom-styles=".border-slate-300 { border-color: #b5e853; border-style: dotted; }"
+    custom-styles=".border-slate-300 { border-color: #7845E9; border-style: dotted; }"
   >
   </bsky-embed>
 
