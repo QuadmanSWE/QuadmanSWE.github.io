@@ -4,21 +4,22 @@
 */
 
 @import "default_colors";
+@import "dsab-colors";
 
 .highlight {
 
   $plaintext: $alto !default;
-  $string: $chelsea-cucumber !default;
-  $literal: $chelsea-cucumber !default;
-  $keyword: $bouquet !default;
+  $string: $dsab-blue !default;
+  $literal: $dsab-blue !default;
+  $keyword: $dsab-violet !default;
   $error-foreground: $cod-grey !default;
-  $error-background: $apple-blossom !default;
+  $error-background: $dsab-purple !default;
   $comment: $grey !default;
-  $preprocessor: $rajah !default;
-  $name-space: $rajah !default;
+  $preprocessor: $dsab-blue !default;
+  $name-space: $dsab-violet !default;
   $name-attribute: $hippie-blue !default;
-  $operator: $rajah !default;
-  $keyword-type: $raw-sienna !default;
+  $operator: $dsab-blue !default;
+  $keyword-type: $dsab-violet !default;
   $regex: $gulf-stream !default;
   $string-escape: $potters-clay !default;
   $deleted: $apple-blossom !default;
