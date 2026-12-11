@@ -25,7 +25,7 @@ Not sure where to put the blame on this one, the helmchart for crdb states that 
 
 I didn't really care about these fields being untracked by argocd so it was easy enough to change the appset I am using to ignore it.
 
-``` yaml
+{% highlight yaml mark_lines="17 18 19 20 21 22 23" %}
 apiVersion: argoproj.io/v1alpha1
 kind: ApplicationSet
 metadata:
@@ -48,8 +48,7 @@ spec:
         jsonPointers:
         - /spec/renewBefore
         - /spec/duration
-
-```
+{% endhighlight %}
 
 ### The database cluster doesn't actually work
 
